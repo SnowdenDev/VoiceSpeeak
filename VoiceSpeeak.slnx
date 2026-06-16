@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="VoiceSpeeak.Backend/VoiceSpeeak.Backend.csproj" />
+  <Project Path="VoiceSpeeak.Frontend/VoiceSpeeak.Frontend.csproj" Id="a2d8173b-8e16-45eb-8152-96f8be975f83" />
+</Solution>
